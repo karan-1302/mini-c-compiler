@@ -1,0 +1,8 @@
+int a, b, max;
+a = 5;
+b = 3;
+if (a > b) {
+    max = a;
+} else {
+    max = b;
+}

@@ -1,0 +1,8 @@
+int balance, rate, years, interest, x, y, z;
+balance = 1000;
+rate = 5;
+years = 2;
+interest = balance * (1 + rate) * years - balance;
+x = 10;
+y = 20;
+z = x + y * 2;

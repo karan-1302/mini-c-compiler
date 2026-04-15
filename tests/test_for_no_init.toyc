@@ -1,0 +1,5 @@
+int i, sum;
+
+for (; i < 3; i = i + 1) {
+    sum = sum + i;
+}
