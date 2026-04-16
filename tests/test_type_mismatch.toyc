@@ -1,0 +1,10 @@
+int x;
+float y;
+double z;
+
+x = 5;
+y = 10.5;
+z = 3.14159;
+
+x = y;
+x = z;

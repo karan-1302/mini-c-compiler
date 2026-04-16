@@ -1,0 +1,15 @@
+int count, sum, product;
+float average, ratio;
+double precision_value;
+
+count = 10;
+sum = 100;
+product = count * sum;
+
+average = 3.14;
+ratio = 2.71;
+
+precision_value = 1.41421356;
+
+sum = average;
+average = precision_value;

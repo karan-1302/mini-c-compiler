@@ -1,0 +1,8 @@
+int x, y, z, p, q, r, result;
+x = 10;
+y = 20;
+z = 5;
+p = x * y;
+q = x * y;
+r = y * x;
+result = p + q + r;
